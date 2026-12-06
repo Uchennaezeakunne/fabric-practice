@@ -1,0 +1,15 @@
+[
+  {
+    "name": "taxi",
+    "path": "/Files",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Files/taxi",
+        "itemId": "30a028cd-a6bb-9147-485b-383446e2fbb1",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactType": "Lakehouse"
+      }
+    }
+  }
+]
